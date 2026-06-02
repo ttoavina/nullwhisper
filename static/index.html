@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NULLWHISPER</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="scene-panel" aria-live="polite">
+        <div class="scene-media">
+          <img id="scene-image" alt="Scene generee par le jeu" hidden>
+          <div id="scene-placeholder" class="scene-placeholder">
+            <span>NULLWHISPER</span>
+          </div>
+        </div>
+
+        <div class="scene-copy">
+          <div class="session-line">
+            <span id="connection-dot" class="connection-dot"></span>
+            <span id="session-label">Aucune session active</span>
+          </div>
+          <h1>NULLWHISPER</h1>
+          <p id="scene-text">
+            Lance une session pour generer la premiere scene.
+          </p>
+        </div>
+      </section>
+
+      <aside class="control-panel">
+        <button id="start-button" class="primary-button" type="button">
+          Nouvelle scene
+        </button>
+
+        <div id="choices" class="choices" aria-label="Choix disponibles"></div>
+
+        <form id="action-form" class="action-form">
+          <label for="action-input">Action libre</label>
+          <textarea
+            id="action-input"
+            name="action"
+            rows="4"
+            placeholder="Ex: J'ouvre la porte sans faire de bruit..."
+          ></textarea>
+          <button id="send-button" type="submit" disabled>Envoyer</button>
+        </form>
+
+        <p id="status-message" class="status-message" role="status"></p>
+      </aside>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
