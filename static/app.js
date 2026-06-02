@@ -56,13 +56,11 @@ function renderScene(data) {
 function renderImage(imageUrl) {
   if (!imageUrl) {
     sceneImage.hidden = true;
-    scenePlaceholder.hidden = false;
     return;
   }
 
   sceneImage.src = imageUrl;
   sceneImage.hidden = false;
-  scenePlaceholder.hidden = true;
 }
 
 function renderChoices(nextChoices) {
